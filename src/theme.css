@@ -1,0 +1,71 @@
+:root {
+  /* 默认（全局） */
+  --color-primary: #5BA88A;
+  --color-primary-light: #C6E4D5;
+  --color-secondary: #7FB3D5;
+  --color-secondary-light: #C8DEF0;
+  --color-bg: #F2F7F4;
+  --color-card: #FFFFFF;
+  --color-text: #2C3E35;
+  --color-text-secondary: #7A8B82;
+  --color-border: #D5E5DC;
+  --color-danger: #E07A5F;
+  --color-success: #5BA88A;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --shadow-card: 0 1px 8px rgba(45,70,55,0.06);
+  --shadow-fab: 0 3px 12px rgba(91,168,138,0.35);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --sidebar-width: 72px;
+  --submenu-width: 130px;
+}
+
+/* 爸爸主题：深蓝 */
+[data-role="dad"] {
+  --role-primary: #3A6B8C;
+  --role-primary-light: #D0E4F2;
+  --role-accent: #5B9BD5;
+  --role-bg: #F0F4F8;
+  --role-gradient: linear-gradient(135deg, #3A6B8C, #5B9BD5);
+}
+
+/* 妈妈主题：莫兰迪粉 */
+[data-role="mom"] {
+  --role-primary: #C38D9E;
+  --role-primary-light: #F2DEE5;
+  --role-accent: #E8B4C0;
+  --role-bg: #FBF5F7;
+  --role-gradient: linear-gradient(135deg, #C38D9E, #E8B4C0);
+}
+
+/* 宝宝主题：明黄 */
+[data-role="baby"] {
+  --role-primary: #F0A040;
+  --role-primary-light: #FDE8C8;
+  --role-accent: #F7C870;
+  --role-bg: #FFFAF2;
+  --role-gradient: linear-gradient(135deg, #F0A040, #F7C870);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+}
+
+#root { max-width: 480px; margin: 0 auto; min-height: 100dvh; position: relative; }
+
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+input, textarea { font-family: inherit; font-size: inherit; }
