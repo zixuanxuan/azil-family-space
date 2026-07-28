@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/azil-family-space/sw.js', { scope: '/azil-family-space/' })})}
